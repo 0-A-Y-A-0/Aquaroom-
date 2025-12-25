@@ -1,0 +1,13 @@
+# Prebuilt Dependencies
+/do_not_send/dependencies/prebuilt/*
+!/do_not_send/dependencies/prebuilt/.gitkeep
+
+# CMake
+CMakeUserPresets.txt
+
+# Build Artifacts
+/do_not_send/out
+
+# IDE
+/.vs
+/.vscode
